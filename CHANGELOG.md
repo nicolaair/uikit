@@ -1,5 +1,19 @@
 # Changelog
 
+## [8.4.0](https://github.com/gravity-ui/uikit/compare/v8.3.0...v8.4.0) (2026-12-07)
+
+
+### Features
+
+* **Select:** pass the event and the reason to onOpenChange ([#2972](https://github.com/gravity-ui/uikit/issues/2972)) ([13698d7](https://github.com/gravity-ui/uikit/commit/13698d71d3e7081ba769c61af126cfa596642f37))
+
+
+### Bug Fixes
+
+* **Tab:** include tab titles in text selection ([#2971](https://github.com/gravity-ui/uikit/issues/2971)) ([09296f1](https://github.com/gravity-ui/uikit/commit/09296f1c30ee83c4b28702a59c91d0a9f70a1057))
+* **TabList:** fix freeze on Home when the More button is focused ([#2964](https://github.com/gravity-ui/uikit/issues/2964)) ([8a9c1d4](https://github.com/gravity-ui/uikit/commit/8a9c1d43db0097ecb4ced82c2f8037b7cfda29f6))
+* **TextArea:** correctly calculate controls size ([#2958](https://github.com/gravity-ui/uikit/issues/2958)) ([824fc72](https://github.com/gravity-ui/uikit/commit/824fc72d9c7ecc76e60b6562411d169d830bd8b6))
+
 ## [8.3.0](https://github.com/gravity-ui/uikit/compare/v8.2.0...v8.3.0) (2026-11-26)
 
 
